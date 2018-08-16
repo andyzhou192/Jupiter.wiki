@@ -20,7 +20,7 @@
       <td align="center"></td>
       <td align="center"></td>
       <td align="center"></td>
-      <td align="center">[#41](https://github.com/fengjiachun/Jupiter/issues/41)</tr>
+      <td align="center"><a href="https://github.com/fengjiachun/Jupiter/issues/41">#41</a></tr>
     </tr>
   </tbody>
 </table>
